@@ -1,0 +1,7 @@
+n_drones,plan,n_sites,nominal_pct,effective_turn300_pct,busy_turn300_pct,effective_turn1200_pct,busy_turn1200_pct,effective_turn2400_pct,busy_turn2400_pct,served,same_event,lost_busy,out_of_range,mean_arrival_s,q,status,gap_pct
+20,mclp,20,87.1,72.4,9.5,65.5,14.7,58.8,20.6,9958,766,3536,2112,210,,,
+20,mexclp,20,84.8,73.1,9.6,67.0,15.1,60.8,21.3,10162,805,2921,2484,213,0.192,FEASIBLE,0.83
+30,mclp,30,95.6,82.5,7.2,75.8,11.4,69.2,16.2,11525,883,3251,713,210,,,
+30,mexclp,30,94.2,83.7,7.3,78.2,11.7,72.2,16.8,11855,946,2623,948,208,0.141,FEASIBLE,1.67
+40,mclp,40,99.0,87.5,5.6,81.5,9.1,75.3,13.1,12398,943,2870,161,199,,,
+40,mexclp,40,96.5,90.8,5.9,86.7,9.7,82.2,14.3,13186,1016,1603,567,202,0.108,FEASIBLE,3.16

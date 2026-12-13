@@ -1,0 +1,25 @@
+{
+  "raw_rows": 99492,
+  "rows_in_box": 99473,
+  "incidents_all": 96909,
+  "incidents_demand": 49359,
+  "demand_train": 32987,
+  "demand_test": 16372,
+  "first_ts": "2015-12-10 17:40:00",
+  "last_ts": "2016-08-24 11:17:02",
+  "train_days": 173.25,
+  "test_days": 84.44,
+  "demand_fire": 14910,
+  "demand_traffic": 34660,
+  "unique_locations_train": 8752,
+  "unique_locations_test": 5947,
+  "extent_x_km": [
+    -34.82,
+    27.62
+  ],
+  "extent_y_km": [
+    -22.63,
+    35.57
+  ],
+  "raw_sha256": "865b9d887a3b68f3c6bdff018dd30b37e78d961be84edd4aedf711e45823c9a5"
+}
